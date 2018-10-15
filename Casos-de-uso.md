@@ -1,12 +1,15 @@
 **Gerenciador de publicações:**
 
-Agendar publicação: O Gerente de Pesquisa seleciona uma pesquisa aprovada e solicita sua publicação. O sistema solicita informações sobre a data de publicação de tal pesquisa e, caso existente, sua data de remoção. 
+Agendar publicação: O Gerente de Pesquisa seleciona uma pesquisa aprovada e solicita sua publicação. O sistema solicita informações sobre a data de publicação de tal pesquisa e, caso existente, sua data de remoção.
+ 
 _Omissão: Não existe uma opção de operação instantânea (Publicar agora)._
 
-Editar uma publicação já feita: O Gerente de Pesquisa seleciona uma publicação feita. O sistema solicita as informações sobre a data de publicação e remoção de publicação que o Gerente de Pesquisa deseja que sejam alteradas. 
+Editar uma publicação já feita: O Gerente de Pesquisa seleciona uma publicação feita. O sistema solicita as informações sobre a data de publicação e remoção de publicação que o Gerente de Pesquisa deseja que sejam alteradas.
+
 _Omissão: Não existe uma opção de operação instantânea (Editar e publicar agora)._
 
 Remover publicação feita: O Gerente de Pesquisa seleciona uma publicação feita e solicita sua remoção. O sistema solicita uma confirmação. O Gerente de Pesquisa confirma a solicitação de tal operação. O sistema remove a publicação feita e informa o Gerente de Pesquisa sobre sua realização.
+
 _Omissão: Não existe a opção de data para remoção, caso quando foi publicada, naquele momento não existia data, mas no momento atual existe._
 
 
@@ -26,7 +29,7 @@ Pode acontecer de:
 
   * a categoria selecionada não possuir nenhum subcomponente. O sistema informa o Gerente de Pesquisa sobre a impossibilidade de aprovar uma categoria sem subcomponentes.
 
-_Inconsistência: Não está claro como são as divisões; Questões, subcategorias e categorias. Uma categoria poderia ser composta de somente uma questão, ou de um grupo de questões que não formam subcategorias, dessa forma, uma categoria poderia ser publicada sem nenhuma subcategaria mas sim com questões. _
+_Inconsistência: Não está claro como são as divisões; Questões, subcategorias e categorias. Uma categoria poderia ser composta de somente uma questão, ou de um grupo de questões que não formam subcategorias, dessa forma, uma categoria poderia ser publicada sem nenhuma subcategaria mas sim com questões._
 
 _Omissão: Todos os envolvidos não deveriam ser notificados com a ação em questão? Talvez receber um email quando for iniciada uma data de publicação, caso alguem queira contextar alguma informação._
 
