@@ -12,6 +12,7 @@ Remover publicação feita: O Gerente de Pesquisa seleciona uma publicação fei
 
 _Omissão: Não existe a opção de data para remoção, caso quando foi publicada, naquele momento não existia data, mas no momento atual existe._
 
+_Fato incorreto: Não é ideal que quando todas as questões ou todas as subcategorias quando aprovadas, tenham sua categoria (mãe) como aprovada tambem. É possivel que mais questões venham a ser adiocinadas ainda e terá uma impressão de que ela está Aprovada sem ter sido finalizada._
 
 
 
