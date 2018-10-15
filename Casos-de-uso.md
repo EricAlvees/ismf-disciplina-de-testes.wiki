@@ -35,5 +35,9 @@ _Inconsistência: Não está claro como são as divisões; Questões, subcategor
 _Omissão: Todos os envolvidos não deveriam ser notificados com a ação em questão? Talvez receber um email quando for iniciada uma data de publicação, caso alguem queira contextar alguma informação._
 
 
+**Aprovar questão:**
 
+Um Gerente de Pesquisa deseja aprovar uma questão em específico. Ele seleciona a questão desejada. O sistema solicita uma confirmação. O Gerente de Pesquisa confirma a realização de tal operação. A questão é aprovada. Se for o único sub componente de uma categoria que tinha seu estado como sendo “Em Construção”, tal categoria também tem seu estado alterado para “Aprovada”, fazendo com que tal processo seja aplicado de maneira análoga aos seus componentes pais.
+
+_Fato incorreto: Não é ideal que quando todas as questões ou todas as subcategorias quando aprovadas, tenham sua categoria (mãe) como aprovada tambem. É possivel que mais questões venham a ser adiocinadas ainda e terá uma impressão de que ela está Aprovada sem ter sido finalizada._
 
